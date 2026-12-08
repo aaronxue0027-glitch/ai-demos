@@ -6,10 +6,12 @@
     "tool": "HKUDS/Game-Anything",
     "date": "2026-12-08",
     "cover": "context-window-survival/cover.png",
-    "summary": "扮演值班 AI 编程智能体，在 Token 预算归零或上下文窗口达到 100% 幻觉崩溃前，通过全读、检索、补丁、测试与压缩修完并测通 5 个线上 Bug。",
-    "playUrl": "context-window-survival/?lang=zh-CN",
-    "playEnUrl": "context-window-survival/?lang=en",
+    "summary": "Pilot an on-call AI coding agent to diagnose, patch, and unit-test 5 production bugs before your token budget drains or context hits 100% and hallucinates.",
+    "summaryZh": "扮演值班 AI 编程智能体，在 Token 预算归零或上下文窗口达到 100% 幻觉崩溃前，通过全读、检索、补丁、测试与压缩修完并测通 5 个线上 Bug。",
+    "playUrl": "context-window-survival/?lang=en",
+    "playZhUrl": "context-window-survival/?lang=zh-CN",
     "tags": ["Browser Game", "RL Env", "i18n", "Canvas"],
-    "metrics": "ga verify 26/26 自动化套件通过 · 构建耗时 29m"
+    "metrics": "ga verify 26/26 auto suites PASS · 29m build",
+    "metricsZh": "ga verify 26/26 自动化套件通过 · 构建耗时 29m"
   }
 ]

@@ -1,17 +1,20 @@
-# AI 工具实战 Demo 合集
+English | [简体中文](./README.zh-CN.md)
 
-在线合集首页：**https://aaronxue0027-glitch.github.io/ai-demos/**
+# AI Tool Lab — Playable Demos
 
-持续沉淀每次实测 AI 工具与 Agent 框架产出的可交互小作品，所有 Demo 均为纯静态资源，可直接在浏览器试玩。
+Live Gallery: **https://aaronxue0027-glitch.github.io/ai-demos/**  
+Chinese Page: **https://aaronxue0027-glitch.github.io/ai-demos/zh/**
 
-## 当前收录
+A growing collection of playable browser demos produced while hands-on testing AI tools and agent frameworks. Every demo is pure static assets and runs directly in the browser.
 
-- **[上下文窗口生存 / Context Window Survival](https://aaronxue0027-glitch.github.io/ai-demos/context-window-survival/?lang=zh-CN)**（`HKUDS/Game-Anything`，`2026-12-08`）：扮演值班 AI 编程智能体，在 Token 预算归零或上下文窗口达到 100% 幻觉崩溃前修复并测通 5 个线上 Bug。
+## Demos
 
-## 如何新增下一个实战 Demo
+- **[Context Window Survival](https://aaronxue0027-glitch.github.io/ai-demos/context-window-survival/?lang=en)** ([中文版](https://aaronxue0027-glitch.github.io/ai-demos/context-window-survival/?lang=zh-CN)) — built with `HKUDS/Game-Anything` (`2026-12-08`): Pilot an on-call AI coding agent to diagnose, patch, and unit-test 5 production bugs before your token budget drains or context hits 100% and hallucinates.
 
-1. 将新工具生成的纯静态构建目录放到仓库根目录（例如 `my-next-demo/`），并放一张封面图（如 `my-next-demo/cover.png`）。
-2. 在 [`demos.json`](./demos.json) 中追加一条记录，然后提交并推送到 `main` 分支即可自动更新 GitHub Pages：
+## Adding the Next Demo
+
+1. Put the static build folder (e.g. `my-next-demo/` plus `my-next-demo/cover.png`) at the repository root.
+2. Append an entry to [`demos.json`](./demos.json), then commit and push to `main` to trigger GitHub Pages deployment:
 
 ```sh
 git add .
