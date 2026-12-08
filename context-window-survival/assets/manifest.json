@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "path": "style-neon-instrument/display.woff2",
+      "kind": "font",
+      "source": {
+        "kind": "reuse",
+        "url": "https://fontsource.org/fonts/ibm-plex-mono/about",
+        "author": "IBM Plex Mono Project Authors",
+        "license": "OFL-1.1",
+        "downloadUrl": "https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.3.0/files/ibm-plex-mono-latin-600-normal.woff2",
+        "sha256": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83",
+        "at": "2026-12-08T19:12:46.402Z"
+      }
+    },
+    {
+      "path": "style-neon-instrument/OFL.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://fontsource.org/fonts/ibm-plex-mono/about",
+        "author": "IBM Plex Mono Project Authors",
+        "license": "OFL-1.1",
+        "downloadUrl": "https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.3.0/LICENSE",
+        "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+        "at": "2026-12-08T19:12:46.406Z"
+      }
+    },
+    {
+      "path": "style-neon-instrument/contact.ogg",
+      "kind": "audio",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactMetal_light_003.ogg",
+        "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1",
+        "at": "2026-12-08T19:12:46.409Z"
+      }
+    },
+    {
+      "path": "style-neon-instrument/CC0.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+        "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+        "at": "2026-12-08T19:12:46.412Z"
+      }
+    },
+    {
+      "path": "style-neon-instrument/tower.png",
+      "kind": "sprite",
+      "size": {
+        "w": 128,
+        "h": 128
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/cartography-pack",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Cartography%20Pack/Retina/towerWatch.png",
+        "sha256": "219aadbc134020e405acecd6eb50c04e3cf1b8ae6e4ccc28a350d0793bb760bd",
+        "at": "2026-12-08T19:12:46.414Z"
+      }
+    },
+    {
+      "path": "style-neon-instrument/art-cc0.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/cartography-pack",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "at": "2026-12-08T19:12:46.416Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+@font-face { font-family: "IBM Plex Mono"; src: url("../assets/style-neon-instrument/display.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+:root {
+  --ga-pack: neon-instrument;
+  --ga-sky: #090f16;
+  --ga-surface: #172431;
+  --ga-ink: #eef6ee;
+  --ga-accent: #82e0d7;
+  --ga-on-accent: #0c2225;
+  --ga-danger: #ffc58a;
+  --ga-success: #b3e8a6;
+  --ga-mid: #748c9f;
+  --ga-night: #0b141d;
+  --ga-ground: #2d4352;
+  --ga-font: "IBM Plex Mono", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+  --ga-weight: 600;
+  --ga-type-small: 13px;
+  --ga-type-body: 16px;
+  --ga-type-label: 22px;
+  --ga-type-title: 36px;
+  --ga-type-display: 58px;
+  --ga-type-readable: max(var(--ga-type-body), 18px);
+  --ga-space-xs: 4px;
+  --ga-space-sm: 8px;
+  --ga-space-md: 12px;
+  --ga-space-lg: 20px;
+  --ga-space-xl: 32px;
+  --ga-radius-action: 6px;
+  --ga-radius-edge: 4px;
+  --ga-radius-icon: 50%;
+  --ga-type-fluid-title: clamp(var(--ga-type-label), 4vw, var(--ga-type-title));
+  --ga-type-fluid-display: clamp(var(--ga-type-title), 6vw, var(--ga-type-display));
+  --ga-type-ceremony: clamp(var(--ga-type-title), 10vw, var(--ga-type-display));
+  --ga-border: 1px;
+  --ga-shadow: 0 2px 0 var(--ga-night);
+  --ga-ease: cubic-bezier(.22,.75,.27,1);
+  --ga-fast: 120ms;
+  --ga-action: 460ms;
+  --ga-idle: 3200ms;
+}

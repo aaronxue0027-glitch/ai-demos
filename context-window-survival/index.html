@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-ga-flow="off" data-ga-state="ready" data-ga-turn="turn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>Context Window Survival</title>
+  <link rel="stylesheet" href="style-pack/entry.css" data-ga-style />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="world" data-ga-world data-ga-art-stage>
+    <canvas id="stage" data-ga-world></canvas>
+
+    <header id="top-hud" data-ga-hud="critical">
+      <div class="hud-title-group">
+        <h1 id="hud-title" data-ga-copy="title">Context Window Survival</h1>
+        <span id="hud-subtitle" data-ga-copy="subtitle">5 bugs vs budget and context</span>
+        <span id="hud-goal" data-ga-goal>Fix and test 5 bugs before tokens hit 0 or context hits 100%.</span>
+      </div>
+
+      <div class="hud-meters">
+        <div class="meter-box" id="meter-budget" data-ga-meter="budget" data-ga-min="0" data-ga-max="115" data-ga-threshold="0" data-ga-fail="below" data-ga-level="ok">
+          <span class="meter-label" data-ga-meter-label>Token Budget</span>
+          <strong class="meter-val" id="val-budget">115</strong>
+          <span class="meter-warn" id="warn-budget" data-ga-warning hidden>Low token budget</span>
+        </div>
+
+        <div class="meter-box" id="meter-context" data-ga-meter="contextPct" data-ga-min="0" data-ga-max="100" data-ga-threshold="100" data-ga-fail="above" data-ga-level="ok">
+          <span class="meter-label" data-ga-meter-label>Context Window</span>
+          <strong class="meter-val" id="val-context">14%</strong>
+          <span class="meter-warn" id="warn-context" data-ga-warning hidden>Context collapse risk</span>
+        </div>
+
+        <div class="meter-box" id="meter-verified" data-ga-meter="verifiedCount" data-ga-min="0" data-ga-max="5" data-ga-deadline="turn" data-ga-due="25" data-ga-target="5" data-ga-level="ok">
+          <span class="meter-label" data-ga-meter-label>Bugs Verified</span>
+          <strong class="meter-val" id="val-verified">0/5</strong>
+          <span class="meter-warn" id="warn-verified" data-ga-warning hidden>Final turns left</span>
+        </div>
+
+        <div class="meter-box" id="meter-turn">
+          <span class="meter-label" id="lbl-turn">Turn</span>
+          <strong class="meter-val" id="val-turn">0/25</strong>
+        </div>
+      </div>
+
+      <div class="hud-controls">
+        <button type="button" class="ga-button" id="btn-lang" data-ga-locale-switch>中文</button>
+        <button type="button" class="ga-button" id="btn-sound" aria-pressed="false">Sound: Off</button>
+        <button type="button" class="ga-button" id="btn-pause" data-ga-ui="pause">Pause</button>
+      </div>
+    </header>
+
+    <div id="world-stage-ui">
+      <div id="target-banner">
+        <span id="active-target-text"></span>
+        <span id="feedback-line" data-ga-feedback role="status" aria-live="polite"></span>
+      </div>
+
+      <div id="onboarding-slot"></div>
+      <div id="action-deck"></div>
+    </div>
+  </main>
+
+  <section id="ready-overlay" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ready-heading">
+    <div class="ga-panel modal-card">
+      <h2 id="ready-heading">On-Call Agent Console</h2>
+      <p id="ready-goal">Fix and test 5 bugs before tokens hit 0 or context hits 100%.</p>
+      <ul class="rule-list">
+        <li id="ready-r1"></li>
+        <li id="ready-r2"></li>
+        <li id="ready-r3"></li>
+      </ul>
+      <div class="modal-actions">
+        <button type="button" class="ga-button" data-primary data-ga-ui="start" id="btn-start">Deploy Agent</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="pause-overlay" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pause-heading" hidden>
+    <div class="ga-panel modal-card">
+      <h2 id="pause-heading">Agent Paused</h2>
+      <div class="modal-actions">
+        <button type="button" class="ga-button" data-primary data-ga-ui="resume" id="btn-resume">Resume</button>
+        <button type="button" class="ga-button" data-ga-ui="reset" id="btn-pause-reset">Reset</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="end-overlay" class="modal-backdrop end-backdrop" role="dialog" aria-modal="true" aria-labelledby="end-heading" hidden>
+    <div class="ga-panel modal-card end-card" id="end-card" data-outcome="won">
+      <div class="end-head">
+        <svg id="end-emblem" width="68" height="68" viewBox="0 0 52 52" fill="none" aria-hidden="true"></svg>
+        <div class="end-titles">
+          <h2 id="end-heading">All 5 Bugs Verified</h2>
+          <p id="end-cause" data-ga-cause="verifiedCount">Bugs Verified reached 5/5.</p>
+        </div>
+      </div>
+      <div id="end-stats" class="breakdown-grid"></div>
+      <div class="modal-actions">
+        <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="btn-restart">Play Again</button>
+        <button type="button" class="ga-button" data-ga-ui="reset" id="btn-end-reset">Reset</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
